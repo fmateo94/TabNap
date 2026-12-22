@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 13px -apple-system, system-ui, sans-serif; width: 300px; margin: 0; padding: 14px; box-sizing: border-box; }
+  button { font: inherit; width: 100%; padding: 7px; margin-bottom: 8px; }
+  label { display: flex; justify-content: space-between; align-items: center; margin: 8px 0; }
+  input[type=number] { width: 60px; font: inherit; }
+  textarea { width: 100%; height: 90px; box-sizing: border-box; font: 12px ui-monospace, monospace; }
+  summary { margin: 10px 0 6px; cursor: pointer; }
+  #status { min-height: 1.3em; margin: 0 0 8px; }
+  #recent { max-height: 180px; overflow-y: auto; padding: 0; margin: 0; list-style: none; }
+  #recent a { display: block; padding: 4px 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+</style>
+</head>
+<body>
+<button id="sleepAll">Sleep all other tabs now</button>
+<button id="protect">Never sleep this site</button>
+<p id="status" role="status"></p>
+<label>Sleep idle tabs automatically <input id="enabled" type="checkbox"></label>
+<label>Minutes before sleeping <input id="minutes" type="number" min="1" max="1440"></label>
+<details>
+  <summary>Never sleep these sites</summary>
+  <textarea id="never" aria-label="Never sleep these sites, one per line" spellcheck="false"></textarea>
+</details>
+<details>
+  <summary>Recently slept (backup)</summary>
+  <ul id="recent"></ul>
+</details>
+<script src="popup.js"></script>
+</body>
+</html>
