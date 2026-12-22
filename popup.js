@@ -5,7 +5,7 @@ const status = (text) => { $("status").textContent = text; };
 
 const REASONS = {
   pinned: "pinned", audio: "playing media", protected: "on your never-sleep list",
-  unsaved: "with unsaved text", noAccess: "without site access", loading: "still loading",
+  unsaved: "with unsaved text", noAccess: "not loaded yet or without site access", loading: "still loading",
   private: "private", active: "in use", failed: "failed"
 };
 
